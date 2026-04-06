@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "langchain-wtmapi"
+version = "0.1.0"
+description = "LangChain Document Loader for WTM API — convert any webpage to Markdown"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+    {name = "Filippo Tedeschi", email = "filippotedeschi98@gmail.com"},
+]
+keywords = ["langchain", "document-loader", "markdown", "web-scraping", "rag", "llm", "wtm-api"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries",
+    "Topic :: Text Processing :: Markup",
+]
+dependencies = [
+    "langchain-core>=0.2.0",
+]
+
+[project.urls]
+Homepage = "https://wtmapi.com"
+Documentation = "https://wtmapi.com/docs"
+Repository = "https://github.com/filtede98/langchain-wtmapi"
